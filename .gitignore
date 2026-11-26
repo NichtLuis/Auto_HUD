@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.mp4
+# Modelle werden von export_mobile.py bzw. GitHub Actions erzeugt
+AutoHudApp/app/src/main/assets/*.onnx
+AutoHudApp/app/src/main/assets/*.bin
+AutoHudApp/app/src/main/assets/cars.json

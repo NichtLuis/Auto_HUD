@@ -1,0 +1,12 @@
+ultralytics>=8.3
+open_clip_torch>=2.24
+opencv-python
+pillow
+numpy
+lap>=0.5.12
+mss
+# optional fuer --ocr:
+# easyocr
+# fuer export_mobile.py (Android-App):
+# onnx
+# onnxruntime

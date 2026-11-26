@@ -1,0 +1,1 @@
+# Hier legt export_mobile.py die Modelle ab (yolo.onnx, clip_visual.onnx, text_emb.bin, cars.json)
