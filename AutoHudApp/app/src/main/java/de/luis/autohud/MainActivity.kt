@@ -135,7 +135,8 @@ class MainActivity : AppCompatActivity() {
                         set(lo + (hi - lo) * p / 100f)
                         show()
                         savePrefs()
-                        overlay.invalidate()
+                        // "overlay" allein waere hier die ViewOverlay-Eigenschaft der SeekBar
+                        this@MainActivity.overlay.invalidate()
                     }
                     override fun onStartTrackingTouch(s: SeekBar) {}
                     override fun onStopTrackingTouch(s: SeekBar) {}
