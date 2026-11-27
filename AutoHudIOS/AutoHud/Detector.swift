@@ -1,6 +1,5 @@
 import CoreGraphics
 import Foundation
-import OnnxRuntimeBindings
 
 /// YOLO (ONNX) findet Autos im Bild.
 final class Detector {

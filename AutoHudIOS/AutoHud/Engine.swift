@@ -1,6 +1,5 @@
 import CoreGraphics
 import Foundation
-import OnnxRuntimeBindings
 import QuartzCore
 import Vision
 

@@ -1,6 +1,5 @@
 import CoreGraphics
 import Foundation
-import OnnxRuntimeBindings
 
 /// Bildteil von CLIP. Vergleicht den Ausschnitt mit den vorberechneten
 /// Beschreibungen aller Modelle (text_emb.bin) und liefert Wahrscheinlichkeiten.
