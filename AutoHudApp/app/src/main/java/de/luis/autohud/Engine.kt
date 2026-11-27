@@ -40,6 +40,7 @@ class Engine(ctx: Context) {
     @Volatile private var clipMs = 0L
 
     @Volatile var params = LaneParams()
+    @Volatile var zoom = 1f
     @Volatile var useOcr = true
     var thr = 0.2f      // Mindest-Sicherheit fuer eine Modellanzeige
     var every = 4       // jedes Auto hoechstens alle N Frames neu klassifizieren
@@ -95,7 +96,7 @@ class Engine(ctx: Context) {
             }
         }
 
-        val p = params
+        val p = params.forZoom(zoom)
         val views = tracks.map { t ->
             val (line, conf) = describe(t)
             CarView(RectF(t.box), Lanes.laneOf(t.box, bmp.width, bmp.height, p), line, conf)

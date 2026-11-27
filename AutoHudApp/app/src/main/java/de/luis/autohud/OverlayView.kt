@@ -23,6 +23,7 @@ class OverlayView(ctx: Context) : View(ctx) {
     var hudMode = true
     var showGuides = false
     var params = LaneParams()
+    var zoom = 1f
     var status: String? = null
 
     private val green = Color.rgb(80, 255, 80)
@@ -65,9 +66,10 @@ class OverlayView(ctx: Context) : View(ctx) {
             fun my(y: Float) = dy + y * s
 
             if (showGuides) {
-                val vx = params.laneCenter * f.imgW
-                val hy = params.horizon * f.imgH
-                val lw = params.laneWidth * f.imgW
+                val p = params.forZoom(zoom)
+                val vx = p.laneCenter * f.imgW
+                val hy = p.horizon * f.imgH
+                val lw = p.laneWidth * f.imgW
                 c.drawLine(0f, my(hy), w, my(hy), guide)
                 for (k in floatArrayOf(-1.5f, -0.5f, 0.5f, 1.5f)) {
                     c.drawLine(mx(vx), my(hy), mx(vx + k * lw), my(f.imgH.toFloat()), guide)
@@ -119,7 +121,7 @@ class OverlayView(ctx: Context) : View(ctx) {
 
         if (!hudMode && f != null) {
             small.textSize = h / 30f
-            c.drawText("%.1f FPS   YOLO %d ms   CLIP %d ms".format(f.fps, f.detMs, f.clipMs),
+            c.drawText("%.1f FPS   YOLO %d ms   CLIP %d ms   Zoom %.1fx".format(f.fps, f.detMs, f.clipMs, zoom),
                 margin, h - margin, small)
         }
 

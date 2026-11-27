@@ -33,6 +33,19 @@ data class LaneParams(
     var laneCenter: Float = 0.5f,
 )
 
+/**
+ * Rechnet die (bei 1x eingestellten) Spur-Parameter auf eine Zoomstufe um.
+ * Zoom vergroessert um die Bildmitte: Horizont und Spurmitte wandern nach aussen,
+ * die Spurbreite am unteren Bildrand waechst mit.
+ */
+fun LaneParams.forZoom(z: Float): LaneParams {
+    if (z <= 1.01f) return copy()
+    val h = 0.5f + (horizon - 0.5f) * z
+    val c = 0.5f + (laneCenter - 0.5f) * z
+    val lw = if (horizon < 0.99f) laneWidth * (1f - h) / (1f - horizon) else laneWidth
+    return LaneParams(h, lw, c)
+}
+
 object Lanes {
     val ORDER = intArrayOf(-1, 0, 1) // links, eigene Spur, rechts
 

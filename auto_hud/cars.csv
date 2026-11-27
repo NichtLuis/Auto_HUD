@@ -451,3 +451,357 @@ McLaren,Artura,,McLaren Artura,680,700,1500,1550,330,330
 McLaren,720S,,McLaren 720S,720,720,1400,1450,341,341
 McLaren,750S,,McLaren 750S,750,750,1390,1400,332,332
 Bugatti,Chiron,,Bugatti Chiron,1500,1600,1995,2000,420,440
+VW,Fox,,Volkswagen Fox,55,75,1000,1050,148,165
+VW,Bora,,Volkswagen Bora,75,204,1200,1450,170,235
+VW,Golf Plus,,Volkswagen Golf Plus,80,160,1250,1450,170,210
+VW,Corrado,,Volkswagen Corrado,115,190,1150,1300,195,235
+VW,Tayron,,Volkswagen Tayron,150,272,1650,1900,200,240
+VW,Kaefer,,Volkswagen Beetle classic Type 1 Kaefer,34,50,750,850,115,135
+VW,Bulli,,Volkswagen Type 2 bus T1 T2 classic,34,70,1100,1350,105,127
+VW,Karmann Ghia,,Volkswagen Karmann Ghia,30,50,800,900,115,140
+VW,California,,Volkswagen California camper van,110,204,2400,2700,160,205
+Audi,80,,Audi 80 classic sedan,75,174,1000,1300,160,220
+Audi,100,,Audi 100 classic sedan,90,174,1200,1450,170,220
+Audi,A6 e-tron,,Audi A6 e-tron,326,551,2100,2400,210,240
+Audi,Q5 Sportback,,Audi Q5 Sportback,204,367,1800,2000,222,250
+BMW,Z3,,BMW Z3 roadster,115,321,1150,1450,190,250
+BMW,i8,,BMW i8,362,374,1500,1600,250,250
+BMW,iX2,,BMW iX2,204,313,1950,2100,170,180
+BMW,02,,BMW 2002 classic,85,130,950,1050,160,190
+Mercedes,190,,Mercedes-Benz 190 W201,72,235,1100,1350,160,250
+Mercedes,W123,,Mercedes-Benz W123 classic,55,185,1300,1500,130,195
+Mercedes,W124,,Mercedes-Benz W124,72,326,1300,1700,160,250
+Mercedes,CLK,,Mercedes-Benz CLK,136,367,1400,1700,220,250
+Mercedes,CLE,,Mercedes-Benz CLE coupe,204,449,1700,1950,235,250
+Mercedes,CL,,Mercedes-Benz CL coupe,306,630,1900,2200,250,250
+Mercedes,M-Klasse,,Mercedes-Benz M-Class ML,190,585,2000,2400,190,250
+Mercedes,GLK,,Mercedes-Benz GLK,143,306,1750,1900,190,235
+Mercedes,R-Klasse,,Mercedes-Benz R-Class,190,510,2100,2400,200,250
+Mercedes,X-Klasse,,Mercedes-Benz X-Class pickup,163,258,2100,2300,170,205
+Mercedes,T-Klasse,,Mercedes-Benz T-Class,102,131,1450,1600,160,180
+Mercedes,Viano,,Mercedes-Benz Viano,109,258,2000,2300,160,201
+Mercedes,EQV,,Mercedes-Benz EQV,204,204,2600,2700,140,160
+Mercedes,SLS AMG,,Mercedes-Benz SLS AMG gullwing,571,631,1600,1700,317,320
+Mercedes,SLR,,Mercedes-Benz SLR McLaren,626,650,1700,1750,334,337
+Mercedes,Pagode,,Mercedes-Benz SL Pagode W113 classic,120,170,1300,1350,190,200
+Mercedes,Maybach,,Mercedes-Maybach S-Class,503,630,2250,2450,250,250
+Porsche,944,,Porsche 944 classic,163,250,1200,1400,220,260
+Porsche,928,,Porsche 928 classic,240,350,1450,1600,230,275
+Porsche,356,,Porsche 356 classic,44,130,800,950,140,200
+Porsche,918 Spyder,,Porsche 918 Spyder,887,887,1650,1700,345,345
+Porsche,Carrera GT,,Porsche Carrera GT,612,612,1380,1400,330,330
+Opel,Agila,,Opel Agila,65,94,950,1050,150,175
+Opel,Karl,,Opel Karl,73,75,900,950,160,170
+Opel,Tigra,,Opel Tigra,90,125,1050,1250,185,205
+Opel,Signum,,Opel Signum,122,280,1500,1700,200,250
+Opel,Omega,,Opel Omega,115,218,1400,1700,190,240
+Opel,Antara,,Opel Antara,150,184,1750,1900,175,200
+Opel,Cascada,,Opel Cascada,120,200,1650,1800,200,235
+Opel,GT,,Opel GT roadster,264,264,1300,1350,229,229
+Opel,Calibra,,Opel Calibra,115,204,1200,1350,205,245
+Opel,Kadett,,Opel Kadett classic,55,150,850,1100,145,215
+Opel,Manta,,Opel Manta classic,60,110,950,1100,150,200
+Opel,Frontera,,Opel Frontera 2025,110,136,1350,1550,150,180
+Opel,Rocks-e,,Opel Rocks-e microcar,8,8,470,480,45,45
+Ford,B-Max,,Ford B-Max,75,120,1250,1350,160,189
+Ford,Fusion,,Ford Fusion,68,100,1150,1250,155,175
+Ford,Edge,,Ford Edge,180,238,1950,2050,200,211
+Ford,Bronco,,Ford Bronco,335,335,2300,2450,160,160
+Ford,Capri,,Ford Capri electric 2024,170,340,2100,2200,160,180
+Ford,Escort,,Ford Escort classic,60,150,900,1200,150,220
+Ford,Sierra,,Ford Sierra classic,60,204,1050,1300,155,245
+Ford,Tourneo Courier,,Ford Tourneo Courier,100,125,1250,1350,165,180
+Ford,F-150,,Ford F-150 pickup truck,290,580,2000,2700,170,180
+Ford,GT,,Ford GT supercar,656,660,1385,1450,348,348
+Skoda,Roomster,,Skoda Roomster,64,105,1150,1300,155,190
+Skoda,Felicia,,Skoda Felicia,54,75,950,1050,150,170
+Seat,Arosa,,Seat Arosa,50,100,850,950,150,180
+Seat,Cordoba,,Seat Cordoba,64,160,1050,1200,160,220
+Seat,Altea,,Seat Altea,90,240,1300,1450,170,235
+Seat,Exeo,,Seat Exeo,120,211,1400,1550,200,240
+Hyundai,Atos,,Hyundai Atos,58,63,850,900,142,150
+Hyundai,Getz,,Hyundai Getz,67,106,950,1100,155,185
+Hyundai,Matrix,,Hyundai Matrix,82,103,1250,1350,165,185
+Hyundai,ix20,,Hyundai ix20,90,125,1250,1350,168,182
+Hyundai,i40,,Hyundai i40,116,177,1450,1650,190,215
+Hyundai,Veloster,,Hyundai Veloster,140,275,1250,1450,200,250
+Hyundai,H-1,,Hyundai H-1 van,116,170,2000,2300,160,180
+Hyundai,Ioniq 9,,Hyundai Ioniq 9,218,435,2400,2650,180,200
+Kia,Venga,,Kia Venga,75,128,1200,1350,160,185
+Kia,Carens,,Kia Carens,115,177,1400,1650,180,200
+Kia,Carnival,,Kia Carnival,200,242,2000,2300,185,190
+Kia,EV4,,Kia EV4,204,204,1750,1850,170,170
+Kia,PV5,,Kia PV5 electric van,163,163,1750,1900,135,135
+Toyota,iQ,,Toyota iQ,68,98,850,950,150,170
+Toyota,Verso,,Toyota Verso,112,177,1450,1650,180,200
+Toyota,Urban Cruiser,,Toyota Urban Cruiser,101,184,1250,1900,170,175
+Toyota,Corolla Cross,,Toyota Corolla Cross,197,197,1550,1650,180,180
+Toyota,Highlander,,Toyota Highlander,248,248,2050,2150,180,180
+Toyota,Mirai,,Toyota Mirai,182,182,1900,1950,175,175
+Toyota,Celica,,Toyota Celica,143,192,1100,1200,205,225
+Toyota,MR2,,Toyota MR2,140,140,950,1000,210,210
+Toyota,Hiace,,Toyota Hiace van,95,150,1900,2200,145,160
+Lexus,CT,,Lexus CT 200h,136,136,1400,1450,180,180
+Lexus,GS,,Lexus GS,245,477,1700,1850,230,270
+Lexus,LS,,Lexus LS,359,359,2200,2350,250,250
+Lexus,RC,,Lexus RC coupe,223,477,1750,1850,190,270
+Lexus,RZ,,Lexus RZ,224,313,1950,2100,160,160
+Lexus,LFA,,Lexus LFA,560,570,1480,1500,325,325
+Mazda,5,,Mazda 5 minivan,115,150,1450,1550,180,200
+Mazda,CX-7,,Mazda CX-7,173,260,1650,1800,190,210
+Mazda,RX-8,,Mazda RX-8,192,231,1300,1400,228,235
+Mazda,MX-5 RF,,Mazda MX-5 RF targa,160,184,1050,1150,210,220
+Honda,Accord,,Honda Accord,156,201,1450,1650,200,230
+Honda,Insight,,Honda Insight,88,98,1150,1250,182,182
+Honda,FR-V,,Honda FR-V,125,150,1450,1550,180,190
+Honda,CR-Z,,Honda CR-Z,124,137,1150,1200,200,200
+Honda,S2000,,Honda S2000,241,241,1250,1300,240,240
+Honda,NSX,,Honda NSX,581,581,1750,1800,307,307
+Honda,Prelude,,Honda Prelude,200,200,1450,1500,200,200
+Honda,e:Ny1,,Honda e:Ny1,204,204,1750,1800,160,160
+Nissan,Pixo,,Nissan Pixo,68,68,850,900,155,155
+Nissan,Note,,Nissan Note,80,110,1100,1250,165,185
+Nissan,Almera,,Nissan Almera,90,114,1100,1250,170,190
+Nissan,Primera,,Nissan Primera,109,140,1300,1450,185,205
+Nissan,Pulsar,,Nissan Pulsar,110,190,1250,1350,190,217
+Nissan,Cube,,Nissan Cube,110,110,1250,1300,170,170
+Nissan,Murano,,Nissan Murano,190,256,1850,2000,196,210
+Nissan,Pathfinder,,Nissan Pathfinder,174,231,2100,2400,175,190
+Nissan,Townstar,,Nissan Townstar,102,130,1450,1650,132,183
+Nissan,Primastar,,Nissan Primastar van,110,170,1800,2100,155,185
+Nissan,Interstar,,Nissan Interstar van,110,180,2000,2600,140,160
+Nissan,350Z,,Nissan 350Z,280,313,1450,1550,250,250
+Renault,Modus,,Renault Modus,65,111,1100,1250,155,185
+Renault,Laguna,,Renault Laguna,110,241,1350,1600,190,245
+Renault,Fluence,,Renault Fluence,90,140,1250,1400,175,205
+Renault,Vel Satis,,Renault Vel Satis,150,241,1650,1800,200,235
+Renault,Symbioz,,Renault Symbioz,145,145,1450,1500,170,170
+Renault,Rafale,,Renault Rafale,200,300,1650,1850,180,180
+Renault,4 E-Tech,,Renault 4 E-Tech electric,120,150,1450,1550,150,150
+Renault,Twizy,,Renault Twizy,5,17,450,480,45,85
+Renault,R5 Turbo,,Renault R5 Turbo classic,160,160,970,970,200,200
+Dacia,Lodgy,,Dacia Lodgy,90,115,1200,1350,165,180
+Dacia,Dokker,,Dacia Dokker,75,115,1200,1350,155,180
+Peugeot,106,,Peugeot 106,45,120,800,950,140,200
+Peugeot,107,,Peugeot 107,68,68,800,900,157,157
+Peugeot,206,,Peugeot 206,60,180,950,1200,155,220
+Peugeot,207,,Peugeot 207,68,200,1100,1300,160,235
+Peugeot,307,,Peugeot 307,90,180,1200,1450,170,220
+Peugeot,406,,Peugeot 406,90,207,1300,1500,180,235
+Peugeot,407,,Peugeot 407,110,241,1450,1700,190,245
+Peugeot,607,,Peugeot 607,136,241,1650,1800,200,245
+Peugeot,807,,Peugeot 807,120,204,1700,1850,175,200
+Peugeot,1007,,Peugeot 1007,73,109,1150,1250,160,185
+Peugeot,4007,,Peugeot 4007,156,156,1750,1850,190,190
+Peugeot,4008,,Peugeot 4008,115,150,1400,1500,180,190
+Peugeot,RCZ,,Peugeot RCZ,156,270,1300,1400,210,250
+Peugeot,Bipper,,Peugeot Bipper,75,95,1150,1250,150,160
+Peugeot,Partner,,Peugeot Partner van,75,130,1350,1600,135,185
+Citroen,Saxo,,Citroen Saxo,45,120,800,950,140,205
+Citroen,Xsara,,Citroen Xsara,75,167,1050,1300,165,220
+Citroen,Xsara Picasso,,Citroen Xsara Picasso,90,136,1250,1400,165,190
+Citroen,Xantia,,Citroen Xantia,90,194,1250,1450,175,230
+Citroen,C2,,Citroen C2,61,122,900,1050,155,200
+Citroen,C3 Picasso,,Citroen C3 Picasso,95,120,1250,1350,165,183
+Citroen,C4 Cactus,,Citroen C4 Cactus,75,130,1000,1250,165,207
+Citroen,C5,,Citroen C5 sedan,110,241,1450,1700,190,240
+Citroen,C6,,Citroen C6,208,241,1800,1900,230,240
+Citroen,C8,,Citroen C8 minivan,120,170,1650,1850,175,200
+Citroen,C-Crosser,,Citroen C-Crosser,156,170,1700,1800,190,200
+Citroen,C-Zero,,Citroen C-Zero,67,67,1050,1100,130,130
+Citroen,Nemo,,Citroen Nemo,75,95,1150,1250,150,160
+Citroen,Ami,,Citroen Ami microcar,8,8,470,490,45,45
+Citroen,2CV,,Citroen 2CV classic,9,29,550,600,65,115
+Citroen,DS classic,,Citroen DS classic 1960s,75,141,1200,1350,140,188
+Citroen,BX,,Citroen BX,62,160,850,1100,150,220
+Citroen,CX,,Citroen CX,102,168,1250,1450,170,220
+DS,5,,DS 5,120,225,1500,1650,190,235
+DS,9,,DS 9,225,360,1750,1900,230,250
+DS,N8,,DS N8 electric 2025,230,375,2100,2300,190,190
+Fiat,Seicento,,Fiat Seicento,54,54,750,800,150,150
+Fiat,Uno,,Fiat Uno classic,45,118,750,950,140,200
+Fiat,Bravo,,Fiat Bravo,90,150,1250,1400,175,212
+Fiat,Stilo,,Fiat Stilo,80,170,1200,1400,170,215
+Fiat,Croma,,Fiat Croma,120,200,1450,1600,190,215
+Fiat,Idea,,Fiat Idea,77,120,1150,1300,160,185
+Fiat,Multipla,,Fiat Multipla,103,120,1300,1400,170,180
+Fiat,Qubo,,Fiat Qubo,75,95,1200,1300,150,160
+Fiat,Fiorino,,Fiat Fiorino,75,95,1150,1250,150,160
+Fiat,Sedici,,Fiat Sedici,107,135,1250,1400,175,180
+Fiat,Freemont,,Fiat Freemont,140,280,1850,2100,180,206
+Fiat,Fullback,,Fiat Fullback pickup,150,181,1850,2100,170,180
+Fiat,124 Spider,,Fiat 124 Spider 2016,140,140,1050,1100,215,215
+Fiat,Coupe,,Fiat Coupe 1990s,139,220,1250,1350,205,250
+Fiat,Barchetta,,Fiat Barchetta,131,131,1050,1100,200,200
+Fiat,Topolino,,Fiat Topolino microcar,8,8,500,520,45,45
+Fiat,Grande Panda,,Fiat Grande Panda 2025,100,113,1250,1450,160,160
+Fiat,Scudo,,Fiat Scudo van,100,180,1700,2100,145,170
+Fiat,Nuova 500,,Fiat Nuova 500 classic 1960s,13,18,470,500,85,100
+Abarth,500e,,Abarth 500e,155,155,1400,1450,155,155
+Abarth,600e,,Abarth 600e,240,280,1600,1650,200,200
+Alfa Romeo,147,,Alfa Romeo 147,105,250,1200,1400,185,246
+Alfa Romeo,156,,Alfa Romeo 156,105,250,1250,1450,190,250
+Alfa Romeo,159,,Alfa Romeo 159,120,260,1450,1700,190,250
+Alfa Romeo,166,,Alfa Romeo 166,150,240,1500,1650,200,243
+Alfa Romeo,Brera,,Alfa Romeo Brera,185,260,1500,1650,222,250
+Alfa Romeo,Spider,,Alfa Romeo Spider 939,185,260,1550,1750,220,244
+Alfa Romeo,GT,,Alfa Romeo GT coupe,140,240,1300,1450,205,243
+Alfa Romeo,4C,,Alfa Romeo 4C,240,240,900,1000,258,258
+Alfa Romeo,8C,,Alfa Romeo 8C Competizione,450,450,1585,1600,292,292
+Lancia,Ypsilon,,Lancia Ypsilon,60,156,950,1300,150,190
+Lancia,Delta,,Lancia Delta 2008,120,200,1300,1450,185,230
+Lancia,Musa,,Lancia Musa,77,120,1200,1300,160,185
+Lancia,Thema,,Lancia Thema,190,286,1950,2050,220,240
+Lancia,Voyager,,Lancia Voyager minivan,163,283,2000,2200,185,209
+Jeep,Patriot,,Jeep Patriot,140,170,1500,1600,180,190
+Jeep,Commander,,Jeep Commander,218,305,2200,2350,180,200
+Jeep,Gladiator,,Jeep Gladiator pickup,264,264,2300,2400,177,177
+Land Rover,Defender classic,,Land Rover Defender classic 110,90,150,1750,2100,130,145
+Jaguar,X-Type,,Jaguar X-Type,130,230,1450,1600,200,235
+Jaguar,S-Type,,Jaguar S-Type,200,400,1600,1800,220,250
+Jaguar,XK,,Jaguar XK,300,550,1600,1750,250,300
+Jaguar,E-Type,,Jaguar E-Type classic,265,276,1200,1350,230,240
+Volvo,C30,,Volvo C30,100,230,1250,1400,180,240
+Volvo,C70,,Volvo C70,136,230,1600,1750,200,240
+Volvo,S40,,Volvo S40,100,230,1250,1450,180,240
+Volvo,V50,,Volvo V50,100,230,1300,1500,180,240
+Volvo,S80,,Volvo S80,136,315,1550,1750,200,250
+Volvo,V70,,Volvo V70,115,305,1550,1800,190,250
+Volvo,XC70,,Volvo XC70,163,305,1700,1900,190,225
+Volvo,EX40,,Volvo EX40,238,408,2050,2200,180,180
+Volvo,ES90,,Volvo ES90,333,680,2300,2450,180,180
+Volvo,240,,Volvo 240 classic,82,155,1250,1450,150,185
+Volvo,850,,Volvo 850,106,250,1350,1550,185,250
+Saab,9-5,,Saab 9-5,150,300,1500,1800,210,250
+Saab,900,,Saab 900 classic,100,185,1200,1400,170,230
+Saab,9000,,Saab 9000,130,225,1300,1500,190,250
+Mini,Cabrio,,Mini Cooper Convertible,102,231,1250,1400,185,250
+Mini,Paceman,,Mini Paceman,112,218,1300,1450,185,225
+Mini,Coupe,,Mini Coupe Roadster R58,122,211,1150,1250,200,240
+Mini,Aceman,,Mini Aceman,184,258,1700,1800,160,170
+Mini,Classic,,Mini classic 1960s Austin Morris,34,90,600,700,120,160
+Smart,roadster,,Smart roadster,61,101,800,850,160,175
+Smart,#5,,Smart #5,363,646,2200,2400,200,200
+Suzuki,Alto,,Suzuki Alto,68,68,850,900,155,155
+Suzuki,Celerio,,Suzuki Celerio,68,68,850,900,155,155
+Suzuki,Splash,,Suzuki Splash,68,94,950,1050,160,175
+Suzuki,Wagon R,,Suzuki Wagon R+,58,77,850,950,145,155
+Suzuki,Liana,,Suzuki Liana,91,107,1150,1250,165,175
+Suzuki,SX4,,Suzuki SX4,107,120,1150,1300,170,180
+Suzuki,Baleno,,Suzuki Baleno,90,111,900,1000,180,200
+Suzuki,Grand Vitara,,Suzuki Grand Vitara,120,169,1500,1700,160,185
+Suzuki,Swace,,Suzuki Swace,122,122,1400,1450,180,180
+Suzuki,Across,,Suzuki Across,306,306,1950,2000,180,180
+Suzuki,e Vitara,,Suzuki e Vitara electric,144,184,1700,1900,150,150
+Mitsubishi,Lancer,,Mitsubishi Lancer,109,160,1250,1450,180,205
+Mitsubishi,Lancer Evolution,,Mitsubishi Lancer Evolution,280,295,1450,1550,240,250
+Mitsubishi,Pajero,,Mitsubishi Pajero,170,200,2100,2400,170,180
+Mitsubishi,Galant,,Mitsubishi Galant,136,200,1350,1500,200,230
+Mitsubishi,Carisma,,Mitsubishi Carisma,82,125,1150,1250,170,200
+Mitsubishi,Grandis,,Mitsubishi Grandis,136,165,1550,1700,180,195
+Mitsubishi,i-MiEV,,Mitsubishi i-MiEV,67,67,1100,1100,130,130
+Mitsubishi,3000GT,,Mitsubishi 3000GT,286,286,1700,1750,250,250
+Subaru,Legacy,,Subaru Legacy,150,265,1350,1550,190,240
+Subaru,Levorg,,Subaru Levorg,150,170,1450,1600,190,210
+Subaru,Justy,,Subaru Justy,69,92,950,1000,155,170
+Subaru,Trezia,,Subaru Trezia,90,99,1100,1150,170,175
+Subaru,Tribeca,,Subaru Tribeca,245,258,1900,2000,200,205
+Subaru,Solterra,,Subaru Solterra,218,218,1950,2050,160,160
+Chevrolet,Matiz,,Chevrolet Matiz Daewoo,51,67,800,850,145,155
+Chevrolet,Kalos,,Chevrolet Kalos,72,94,1000,1100,160,175
+Chevrolet,Aveo,,Chevrolet Aveo,70,115,1050,1200,160,190
+Chevrolet,Lacetti,,Chevrolet Lacetti,95,121,1200,1350,170,195
+Chevrolet,Cruze,,Chevrolet Cruze,113,163,1300,1450,180,210
+Chevrolet,Orlando,,Chevrolet Orlando,130,163,1550,1700,185,200
+Chevrolet,Captiva,,Chevrolet Captiva,136,258,1800,2000,180,200
+Chevrolet,Trax,,Chevrolet Trax,115,140,1350,1450,170,195
+Chevrolet,Volt,,Chevrolet Volt,150,150,1700,1750,161,161
+Chevrolet,Tahoe,,Chevrolet Tahoe,355,426,2500,2700,170,180
+Chevrolet,Silverado,,Chevrolet Silverado pickup,285,426,2100,2700,170,180
+Daihatsu,Cuore,,Daihatsu Cuore,58,70,750,850,145,160
+Daihatsu,Sirion,,Daihatsu Sirion,70,103,900,1000,160,180
+Daihatsu,Terios,,Daihatsu Terios,86,105,1150,1250,150,160
+Daihatsu,Materia,,Daihatsu Materia,103,103,1050,1100,170,170
+Daihatsu,Copen,,Daihatsu Copen,68,87,850,900,160,180
+Dodge,Caliber,,Dodge Caliber,140,170,1350,1450,190,200
+Dodge,Journey,,Dodge Journey,140,280,1750,1950,180,200
+Dodge,Nitro,,Dodge Nitro,177,260,1900,2000,180,190
+Dodge,Charger,,Dodge Charger,300,717,1800,2100,240,320
+Dodge,Durango,,Dodge Durango,295,720,2100,2500,200,290
+Dodge,Viper,,Dodge Viper,450,655,1500,1600,300,330
+Chrysler,PT Cruiser,,Chrysler PT Cruiser,121,223,1350,1500,175,205
+Chrysler,300C,,Chrysler 300C,190,431,1750,1950,230,250
+Chrysler,Grand Voyager,,Chrysler Grand Voyager,150,283,2000,2200,180,209
+Chrysler,Sebring,,Chrysler Sebring,140,186,1450,1550,190,210
+Cadillac,Escalade,,Cadillac Escalade,409,426,2600,2800,180,180
+Cadillac,Lyriq,,Cadillac Lyriq,528,528,2600,2650,190,190
+Cadillac,CTS,,Cadillac CTS,211,564,1700,1900,225,300
+Tesla,Cybertruck,,Tesla Cybertruck,600,845,2900,3100,180,209
+Genesis,G70,,Genesis G70,245,370,1650,1800,240,270
+Genesis,G80,,Genesis G80,304,370,1850,2350,225,250
+Genesis,GV60,,Genesis GV60,229,490,2000,2200,185,235
+Genesis,GV80,,Genesis GV80,304,380,2150,2300,210,240
+Infiniti,Q30,,Infiniti Q30,109,211,1400,1550,190,230
+Infiniti,Q50,,Infiniti Q50,170,405,1600,1850,230,250
+Infiniti,QX70,,Infiniti QX70 FX,238,390,1900,2100,212,250
+KGM,Musso,,SsangYong Musso pickup,181,202,2050,2250,170,185
+KGM,Actyon,,SsangYong Actyon,149,163,1700,1850,170,180
+KGM,Torres,,KGM Torres,163,207,1600,2000,170,175
+Lada,Niva,,Lada Niva 4x4,80,83,1200,1300,142,142
+Lada,2107,,Lada 2107 classic,69,77,1000,1050,145,150
+Trabant,601,,Trabant 601,26,26,600,620,100,100
+Wartburg,353,,Wartburg 353,50,50,900,950,125,125
+Lynk & Co,02,,Lynk & Co 02,272,272,1900,2000,180,180
+Zeekr,001,,Zeekr 001,544,1000,2300,2450,200,240
+Zeekr,X,,Zeekr X,272,428,1850,1950,180,190
+Zeekr,7X,,Zeekr 7X,421,646,2250,2450,210,210
+Nio,ET5,,Nio ET5,490,490,2150,2200,200,200
+Nio,ET7,,Nio ET7,653,653,2350,2400,200,200
+Nio,EL6,,Nio EL6 ES6,490,490,2250,2300,200,200
+Xpeng,P7,,Xpeng P7,276,473,2000,2200,170,200
+Xpeng,G9,,Xpeng G9,313,551,2300,2450,200,200
+Leapmotor,C10,,Leapmotor C10,218,218,1900,1950,170,170
+Leapmotor,B10,,Leapmotor B10,218,218,1750,1850,170,170
+Omoda,5,,Omoda 5,185,204,1450,1650,172,180
+Jaecoo,7,,Jaecoo 7,147,204,1600,1800,180,180
+GWM,Ora 03,,GWM Ora 03 Funky Cat,171,171,1550,1600,160,160
+GWM,Wey 05,,Wey Coffee 01 05,476,476,2400,2450,180,180
+Aiways,U5,,Aiways U5,204,204,1750,1800,150,150
+Hongqi,E-HS9,,Hongqi E-HS9,551,551,2500,2550,200,200
+Voyah,Free,,Voyah Free,489,489,2300,2350,200,200
+Maxus,eDeliver,,Maxus eDeliver van,122,204,1800,2500,90,120
+VinFast,VF8,,VinFast VF8,349,402,2550,2600,200,200
+Fisker,Ocean,,Fisker Ocean,275,564,2150,2450,205,205
+Microlino,Microlino,,Microlino bubble car,17,17,500,550,90,90
+BYD,Seal 6,,BYD Seal 6 estate,212,212,1700,1850,180,180
+MAN,TGE,,MAN TGE van,102,177,2000,2800,145,165
+Polestar,1,,Polestar 1,609,609,2350,2350,250,250
+Lotus,Evora,,Lotus Evora,280,436,1400,1450,261,300
+Lotus,Evija,,Lotus Evija,2039,2039,1680,1700,350,350
+Morgan,Plus Four,,Morgan Plus Four,258,258,1000,1050,240,240
+Caterham,Seven,,Caterham Seven,85,310,500,600,160,250
+Alpine,A610,,Alpine A610 classic,250,250,1350,1400,265,265
+Aston Martin,DB9,,Aston Martin DB9,450,517,1750,1800,300,300
+Aston Martin,Rapide,,Aston Martin Rapide,477,560,1950,2050,296,330
+Aston Martin,Valkyrie,,Aston Martin Valkyrie,1160,1160,1030,1100,350,350
+Bentley,Mulsanne,,Bentley Mulsanne,512,537,2600,2700,296,305
+Bugatti,Veyron,,Bugatti Veyron,1001,1200,1900,2000,407,431
+Koenigsegg,Jesko,,Koenigsegg Jesko Agera Regera,1176,1600,1400,1500,400,480
+Pagani,Huayra,,Pagani Huayra Zonda,760,864,1250,1350,350,380
+Rimac,Nevera,,Rimac Nevera,1914,1914,2300,2300,412,412
+Ferrari,599,,Ferrari 599 GTB,620,670,1600,1700,330,330
+Ferrari,F12,,Ferrari F12berlinetta,740,780,1525,1630,340,340
+Ferrari,FF,,Ferrari FF GTC4Lusso,610,690,1790,1900,320,335
+Ferrari,LaFerrari,,Ferrari LaFerrari,963,963,1585,1585,350,350
+Ferrari,Enzo,,Ferrari Enzo,660,660,1365,1400,350,350
+Ferrari,F40,,Ferrari F40 classic,478,478,1100,1250,324,324
+Ferrari,Testarossa,,Ferrari Testarossa classic,390,440,1500,1550,290,315
+Lamborghini,Murcielago,,Lamborghini Murcielago,580,670,1550,1650,330,342
+Lamborghini,Diablo,,Lamborghini Diablo,492,575,1450,1600,325,338
+Lamborghini,Countach,,Lamborghini Countach classic,375,455,1450,1500,295,300
+McLaren,12C,,McLaren MP4-12C 650S,600,650,1430,1450,333,333
+McLaren,600LT,,McLaren 600LT,600,600,1350,1400,328,328
+McLaren,765LT,,McLaren 765LT,765,765,1340,1400,330,330
+McLaren,Senna,,McLaren Senna,800,800,1200,1300,335,335
+McLaren,P1,,McLaren P1,916,916,1450,1500,350,350
+McLaren,GTS,,McLaren GTS,635,635,1520,1600,326,326

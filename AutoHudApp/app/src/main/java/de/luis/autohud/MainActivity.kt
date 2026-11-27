@@ -18,6 +18,7 @@ import android.widget.SeekBar
 import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import androidx.camera.core.Camera
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ImageAnalysis
 import androidx.camera.core.ImageProxy
@@ -43,6 +44,10 @@ class MainActivity : AppCompatActivity() {
 
     @Volatile private var engine: Engine? = null
     private val params = LaneParams()
+    private var camera: Camera? = null
+    private var zoomPref = 1f            // gewuenschter Zoom (Einstellung)
+    @Volatile private var currentZoom = 1f // tatsaechlicher Zoom der Kamera
+    private var zoomApplied = false
 
     private val askCamera = registerForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
         if (ok) startCamera() else overlay.status = "Ohne Kamera-Berechtigung geht es nicht"
@@ -62,6 +67,7 @@ class MainActivity : AppCompatActivity() {
             try {
                 val e = Engine(this)
                 e.params = params
+                e.zoom = currentZoom
                 e.useOcr = getPrefs().getBoolean("ocr", true)
                 engine = e
                 runOnUiThread { overlay.status = null; overlay.invalidate() }
@@ -152,6 +158,11 @@ class MainActivity : AppCompatActivity() {
         slider("Horizont", 0.2f, 0.8f, { params.horizon }) { params.horizon = it }
         slider("Spurbreite", 0.3f, 1.6f, { params.laneWidth }) { params.laneWidth = it }
         slider("Spurmitte", 0.3f, 0.7f, { params.laneCenter }) { params.laneCenter = it }
+        panel.addView(TextView(this).apply {
+            text = "Zoom fuer weiter entfernte Autos (Spuren werden automatisch umgerechnet)"
+            setTextColor(Color.rgb(255, 200, 0))
+        })
+        slider("Zoom", 1f, 8f, { zoomPref }) { zoomPref = it; applyZoom() }
         panel.addView(CheckBox(this).apply {
             text = "Schriftzuege lesen (RS6, M2, GTI ...)"
             setTextColor(Color.WHITE)
@@ -208,13 +219,35 @@ class MainActivity : AppCompatActivity() {
             analysis.setAnalyzer(analysisExec) { analyze(it) }
             try {
                 provider.unbindAll()
-                provider.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, previewUc, analysis)
+                val cam = provider.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, previewUc, analysis)
+                camera = cam
+                // tatsaechlichen Zoom an Erkennung und Anzeige weitergeben
+                cam.cameraInfo.zoomState.observe(this) { zs ->
+                    currentZoom = zs.zoomRatio
+                    engine?.zoom = zs.zoomRatio
+                    overlay.zoom = zs.zoomRatio
+                    overlay.invalidate()
+                    if (!zoomApplied) { // gespeicherten Zoom setzen, sobald die Kamera ihre Grenzen kennt
+                        zoomApplied = true
+                        applyZoom()
+                    }
+                }
             } catch (e: Exception) {
                 Log.e(Engine.TAG, "Kamera-Start fehlgeschlagen", e)
                 overlay.status = "Kamera-Fehler: ${e.message}"
                 overlay.invalidate()
             }
         }, ContextCompat.getMainExecutor(this))
+    }
+
+    /** Setzt den Zoom, begrenzt auf das, was die Kamera kann. Viele Handys wechseln dabei
+     *  automatisch auf das Teleobjektiv, das ist schaerfer als reiner Digitalzoom. */
+    private fun applyZoom() {
+        val cam = camera ?: return
+        val zs = cam.cameraInfo.zoomState.value
+        val lo = zs?.minZoomRatio ?: 1f
+        val hi = zs?.maxZoomRatio ?: 1f
+        cam.cameraControl.setZoomRatio(zoomPref.coerceIn(lo, hi))
     }
 
     private fun analyze(proxy: ImageProxy) {
@@ -250,6 +283,7 @@ class MainActivity : AppCompatActivity() {
         params.horizon = p.getFloat("horizon", 0.5f)
         params.laneWidth = p.getFloat("laneWidth", 0.8f)
         params.laneCenter = p.getFloat("laneCenter", 0.5f)
+        zoomPref = p.getFloat("zoom", 1f)
     }
 
     private fun savePrefs() {
@@ -257,6 +291,7 @@ class MainActivity : AppCompatActivity() {
             .putFloat("horizon", params.horizon)
             .putFloat("laneWidth", params.laneWidth)
             .putFloat("laneCenter", params.laneCenter)
+            .putFloat("zoom", zoomPref)
             .apply()
     }
 
