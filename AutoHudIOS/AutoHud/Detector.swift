@@ -1,26 +1,22 @@
 import CoreGraphics
+import CoreML
 import Foundation
 
-/// YOLO (ONNX) findet Autos im Bild.
+/// YOLO (Core ML) findet Autos im Bild.
 final class Detector {
     static let carClass = 2 // "car" im COCO-Datensatz
 
-    private let session: ORTSession
-    private let inputName: String
-    private let outputName: String
+    private let model: MLModel
     private let canvas: TensorCanvas
+    private let input: MLMultiArray
     private let size: Int
 
-    init(env: ORTEnv, size: Int) throws {
+    init(size: Int) throws {
         self.size = size
-        let opts = try ORTSessionOptions()
-        try opts.setIntraOpNumThreads(4)
-        try opts.setGraphOptimizationLevel(.all)
-        let sess = try ORTSession(env: env, modelPath: try modelPath("yolo", "onnx"), sessionOptions: opts)
-        inputName = try sess.inputNames().first ?? "images"
-        outputName = try sess.outputNames().first ?? "output0"
-        session = sess
-        canvas = TensorCanvas(size: size)
+        model = try ML.load("yolo")
+        let c = TensorCanvas(size: size)
+        canvas = c
+        input = try ML.input(c)
     }
 
     func detect(_ img: CGImage, conf: Float = 0.35) throws -> [CGRect] {
@@ -34,16 +30,14 @@ final class Detector {
         canvas.draw(img, in: CGRect(x: padX, y: padY, width: nw, height: nh), fill: 114.0 / 255.0)
         canvas.fillTensor()
 
-        let shape: [NSNumber] = [1, 3, NSNumber(value: size), NSNumber(value: size)]
-        let input = try ORTValue(tensorData: canvas.data, elementType: .float, shape: shape)
-        let res = try session.run(withInputs: [inputName: input], outputNames: [outputName], runOptions: nil)
-        guard let out = res[outputName] else { return [] }
-        let data = try out.tensorData()
-
+        guard let out = try ML.run(model, input: "images", input, output: "output") else { return [] }
         // Ausgabe [1][4 + 80 Klassen][Kandidaten]
-        let channels = 84
-        let n = data.length / MemoryLayout<Float>.size / channels
-        let o = data.bytes.assumingMemoryBound(to: Float.self)
+        let shape = out.shape.map { $0.intValue }
+        guard shape.count == 3 else { return [] }
+        let channels = shape[1]
+        let n = shape[2]
+        guard channels > 4 + Detector.carClass else { return [] }
+        let o = ML.floats(out)
         let scoreRow = (4 + Detector.carClass) * n
 
         var found: [(CGRect, Float)] = []

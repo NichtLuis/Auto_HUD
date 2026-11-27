@@ -21,23 +21,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Python-Pakete installieren
-        run: |
-          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install ultralytics open_clip_torch onnx onnxruntime opencv-python-headless pillow numpy
-
-      - name: Modelle exportieren
-        working-directory: auto_hud
-        run: python export_mobile.py --out ../models
+      - name: Modelle erzeugen (Befehle stehen in AutoHudIOS/models.sh)
+        run: bash AutoHudIOS/models.sh
 
       - uses: actions/upload-artifact@v4
         with:
           name: modelle
-          path: |
-            models/yolo.onnx
-            models/clip_visual.onnx
-            models/text_emb.bin
-            models/cars.json
+          path: models-out/
           retention-days: 3
 
   ipa:
@@ -68,4 +58,3 @@ jobs:
           name: build-log
           path: |
             AutoHudIOS/build.log
-            AutoHudIOS/resolve.log

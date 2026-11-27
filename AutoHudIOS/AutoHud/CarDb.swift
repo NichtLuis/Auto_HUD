@@ -26,8 +26,10 @@ enum ModelError: LocalizedError {
     }
 }
 
+/// Modelle liegen im Ordner "Models" in der App
 func modelPath(_ name: String, _ ext: String) throws -> String {
-    guard let p = Bundle.main.path(forResource: name, ofType: ext) else {
+    let p = Bundle.main.bundleURL.appendingPathComponent("Models/\(name).\(ext)").path
+    guard FileManager.default.fileExists(atPath: p) else {
         throw ModelError.missing("\(name).\(ext)")
     }
     return p

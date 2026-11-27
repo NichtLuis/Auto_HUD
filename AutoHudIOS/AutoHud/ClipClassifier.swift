@@ -1,7 +1,8 @@
 import CoreGraphics
+import CoreML
 import Foundation
 
-/// Bildteil von CLIP. Vergleicht den Ausschnitt mit den vorberechneten
+/// Bildteil von CLIP (Core ML). Vergleicht den Ausschnitt mit den vorberechneten
 /// Beschreibungen aller Modelle (text_emb.bin) und liefert Wahrscheinlichkeiten.
 final class ClipClassifier {
     static let S = 224
@@ -9,20 +10,16 @@ final class ClipClassifier {
     static let std: [Float] = [0.26862954, 0.26130258, 0.27577711]
 
     private let db: CarDb
-    private let session: ORTSession
-    private let inputName: String
-    private let outputName: String
-    private let canvas = TensorCanvas(size: ClipClassifier.S)
+    private let model: MLModel
+    private let canvas: TensorCanvas
+    private let input: MLMultiArray
 
-    init(env: ORTEnv, db: CarDb) throws {
+    init(db: CarDb) throws {
         self.db = db
-        let opts = try ORTSessionOptions()
-        try opts.setIntraOpNumThreads(4)
-        try opts.setGraphOptimizationLevel(.all)
-        let sess = try ORTSession(env: env, modelPath: try modelPath("clip_visual", "onnx"), sessionOptions: opts)
-        inputName = try sess.inputNames().first ?? "image"
-        outputName = try sess.outputNames().first ?? "emb"
-        session = sess
+        model = try ML.load("clip_visual")
+        let c = TensorCanvas(size: ClipClassifier.S)
+        canvas = c
+        input = try ML.input(c)
     }
 
     func classify(_ crop: CGImage) throws -> [Float] {
@@ -34,14 +31,10 @@ final class ClipClassifier {
         canvas.draw(crop, in: CGRect(x: -(w - S) / 2, y: -(h - S) / 2, width: w, height: h), fill: nil)
         canvas.fillTensor(mean: ClipClassifier.mean, std: ClipClassifier.std)
 
-        let n = NSNumber(value: ClipClassifier.S)
-        let input = try ORTValue(tensorData: canvas.data, elementType: .float, shape: [1, 3, n, n])
-        let res = try session.run(withInputs: [inputName: input], outputNames: [outputName], runOptions: nil)
-        guard let out = res[outputName] else { return [] }
-        let data = try out.tensorData()
+        guard let out = try ML.run(model, input: "image", input, output: "emb") else { return [] }
+        let emb = ML.floats(out)
         let dim = db.dim
-        guard data.length >= dim * MemoryLayout<Float>.size else { return [] }
-        let emb = data.bytes.assumingMemoryBound(to: Float.self)
+        guard emb.count >= dim else { return [] }
 
         // Aehnlichkeit zu jedem Modell, dann Softmax
         let count = db.cars.count

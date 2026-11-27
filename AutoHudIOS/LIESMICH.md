@@ -1,6 +1,6 @@
 # Auto-HUD für das iPhone
 
-Gleiche App wie `AutoHudApp`, nur für iOS (Swift). Die Modelle kommen wie bei Android aus `export_mobile.py`. Statt ML Kit nutzt die App Apples eigene Texterkennung (Vision).
+Gleiche App wie `AutoHudApp`, nur für iOS (Swift). YOLO und CLIP laufen über Core ML (Apples KI-System, nutzt die Neural Engine), statt ML Kit nimmt die App Apples Texterkennung (Vision). `cars.json` und `text_emb.bin` kommen wie bei Android aus `export_mobile.py`, die Core-ML-Modelle aus `export_coreml.py`.
 
 ## 1. App bauen lassen (GitHub)
 
@@ -45,4 +45,7 @@ Wie bei Android: iPhone quer (Lautstärketasten oben), Rückkamera nach vorne.
 | `Geometry.swift` | Spur-Zuordnung, Bild in Tensor umwandeln |
 | `OverlayView.swift` | zeichnet das HUD |
 | `CarDb.swift` | lädt `cars.json` und `text_emb.bin` |
+| `CoreMLUtil.swift` | Core-ML-Modelle laden und ausführen |
+| `models.sh`, `export_coreml.py` | Modelle erzeugen (GitHub Actions, Linux) |
+| `build.sh` | App bauen (GitHub Actions, Mac) |
 | `project.yml` | daraus baut XcodeGen das Xcode-Projekt |

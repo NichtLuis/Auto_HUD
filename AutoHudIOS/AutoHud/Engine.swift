@@ -25,7 +25,6 @@ struct HudFrame {
 /// YOLO jedes Frame, CLIP und Texterkennung im Hintergrund, damit die Anzeige fluessig bleibt.
 final class Engine {
     let db: CarDb
-    private let env: ORTEnv
     private let detector: Detector
     private let clip: ClipClassifier
     private let tracker: Tracker
@@ -48,12 +47,10 @@ final class Engine {
 
     init() throws {
         let d = try CarDb()
-        let e = try ORTEnv(loggingLevel: .warning)
-        detector = try Detector(env: e, size: d.yoloSize)
-        clip = try ClipClassifier(env: e, db: d)
+        detector = try Detector(size: d.yoloSize)
+        clip = try ClipClassifier(db: d)
         tracker = Tracker(nClasses: d.cars.count)
         db = d
-        env = e
     }
 
     private func locked<T>(_ f: () -> T) -> T {
