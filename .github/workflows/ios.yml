@@ -1,0 +1,88 @@
+# Baut die iPhone-App (unsigniert) als AutoHud.ipa. Installieren mit Sideloadly, siehe AutoHudIOS/LIESMICH.md
+name: iPhone-App bauen
+
+on:
+  push:
+    paths:
+      - "AutoHudIOS/**"
+      - "auto_hud/**"
+      - ".github/workflows/ios.yml"
+  workflow_dispatch:
+
+jobs:
+  # Modelle auf Linux exportieren (Linux-Minuten sind billiger als Mac-Minuten)
+  modelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Python-Pakete installieren
+        run: |
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install ultralytics open_clip_torch onnx onnxruntime opencv-python-headless pillow numpy
+
+      - name: Modelle exportieren
+        working-directory: auto_hud
+        run: python export_mobile.py --out ../models
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: modelle
+          path: |
+            models/yolo.onnx
+            models/clip_visual.onnx
+            models/text_emb.bin
+            models/cars.json
+          retention-days: 3
+
+  ipa:
+    needs: modelle
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: modelle
+          path: AutoHudIOS/Models
+
+      - name: Xcode-Projekt erzeugen
+        working-directory: AutoHudIOS
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: App bauen
+        working-directory: AutoHudIOS
+        run: |
+          set -o pipefail
+          xcodebuild -project AutoHud.xcodeproj -scheme AutoHud -configuration Release \
+            -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tee build.log | grep -E "error:|warning: .*AutoHud/|BUILD" || true
+          test -d build/Build/Products/Release-iphoneos/AutoHud.app
+
+      - name: IPA packen
+        working-directory: AutoHudIOS
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/AutoHud.app Payload/
+          zip -qry AutoHud.ipa Payload
+          ls -lh AutoHud.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AutoHud-iPhone
+          path: AutoHudIOS/AutoHud.ipa
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: build-log
+          path: AutoHudIOS/build.log

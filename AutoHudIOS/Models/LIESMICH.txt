@@ -1,0 +1,1 @@
+Hier legt GitHub Actions die Modelle ab (yolo.onnx, clip_visual.onnx, text_emb.bin, cars.json).

@@ -5,3 +5,9 @@ __pycache__/
 AutoHudApp/app/src/main/assets/*.onnx
 AutoHudApp/app/src/main/assets/*.bin
 AutoHudApp/app/src/main/assets/cars.json
+AutoHudIOS/Models/*.onnx
+AutoHudIOS/Models/*.bin
+AutoHudIOS/Models/cars.json
+AutoHudIOS/AutoHud.xcodeproj/
+AutoHudIOS/AutoHud/Info.plist
+AutoHudIOS/build/
