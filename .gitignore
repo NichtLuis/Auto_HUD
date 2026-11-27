@@ -11,3 +11,6 @@ AutoHudIOS/Models/cars.json
 AutoHudIOS/AutoHud.xcodeproj/
 AutoHudIOS/AutoHud/Info.plist
 AutoHudIOS/build/
+AutoHudIOS/*.log
+AutoHudIOS/Payload/
+AutoHudIOS/*.ipa
